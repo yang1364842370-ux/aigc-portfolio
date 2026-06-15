@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="《一天也可以》公益短片、游戏风格画面和服装商品图作品整理。">
+    <title>作品整理 | 一天也可以</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top">作品整理</a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="#film">公益短片</a>
+        <a href="#game">游戏画面</a>
+        <a href="#products">商品图</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="home">
+        <div class="home-title">
+          <p>2026</p>
+          <h1>作品整理</h1>
+          <span>三个分类，点击封面查看对应作品。</span>
+        </div>
+
+        <div class="folder-grid" aria-label="作品分类">
+          <a class="folder-card folder-film" href="#film">
+            <span class="folder-tab"></span>
+            <img src="公益短片（半成品）/20.png" alt="公益短片封面">
+            <div>
+              <small>01 / 24 files</small>
+              <h2>公益短片</h2>
+              <p>《一天也可以》分镜和角色设定。</p>
+            </div>
+          </a>
+
+          <a class="folder-card folder-game" href="#game">
+            <span class="folder-tab"></span>
+            <img src="游戏cg/图片/qwx7y3z6g5sg_Epic_game_CG_spectacular_battle_between_immortals__d088d913-ba48-4d28-b2bb-9eca073518bf.png" alt="游戏画面封面">
+            <div>
+              <small>02 / 35 files</small>
+              <h2>游戏画面</h2>
+              <p>角色、场景图片和短视频。</p>
+            </div>
+          </a>
+
+          <a class="folder-card folder-product" href="#products">
+            <span class="folder-tab"></span>
+            <img src="电商/1/a1c66b8bcbb50a99660289d018584680.png" alt="商品图封面">
+            <div>
+              <small>03 / 24 files</small>
+              <h2>商品图</h2>
+              <p>服装挂拍、模特图和细节图。</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="category" id="film">
+        <div class="category-head">
+          <div>
+            <small>Folder 01</small>
+            <h2>公益短片</h2>
+          </div>
+          <p>《一天也可以》的分镜画面和人物设定。</p>
+        </div>
+
+        <div class="cover-row">
+          <button class="media-button wide-cover" type="button" data-lightbox-src="公益短片（半成品）/00.png" data-lightbox-title="教室">
+            <img src="公益短片（半成品）/00.png" alt="教室">
+          </button>
+          <button class="media-button wide-cover" type="button" data-lightbox-src="公益短片（半成品）/20.png" data-lightbox-title="母女回家">
+            <img src="公益短片（半成品）/20.png" alt="母女回家">
+          </button>
+        </div>
+
+        <h3>角色设定</h3>
+        <div class="character-grid" data-gallery="characters"></div>
+
+        <h3>分镜</h3>
+        <div class="film-grid" data-gallery="film"></div>
+      </section>
+
+      <section class="category dark-category" id="game">
+        <div class="category-head">
+          <div>
+            <small>Folder 02</small>
+            <h2>游戏画面</h2>
+          </div>
+          <p>游戏风格图片和短视频。</p>
+        </div>
+
+        <h3>图片</h3>
+        <div class="game-grid" data-gallery="game"></div>
+
+        <h3>视频</h3>
+        <div class="video-grid" data-gallery="videos"></div>
+      </section>
+
+      <section class="category" id="products">
+        <div class="category-head">
+          <div>
+            <small>Folder 03</small>
+            <h2>商品图</h2>
+          </div>
+          <p>服装商品图整理。</p>
+        </div>
+        <div class="product-grid" data-gallery="products"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>作品整理</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <div class="lightbox" data-lightbox hidden>
+      <button class="lightbox-close" type="button" aria-label="关闭预览" data-lightbox-close>×</button>
+      <figure>
+        <img src="" alt="" data-lightbox-img>
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
